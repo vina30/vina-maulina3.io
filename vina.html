@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Saya</title>
+
+<style>
+/* ================= GLOBAL STYLE ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* NAVBAR */
+header {
+    background: #222;
+    padding: 15px 0;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #00aaff;
+}
+
+/* SECTION GENERAL */
+.section {
+    padding: 50px 10%;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #0077cc, #00aaff);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero span {
+    color: yellow;
+}
+
+.profile-img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+/* SKILL */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.skill-item {
+    background: #00aaff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+/* PROJECT */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #00aaff;
+}
+
+/* EXPERIENCE */
+.exp-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #0077cc;
+    margin-bottom: 20px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+</style>
+
+</head>
+<body>
+
+<!-- ================================= -->
+<!-- ========== NAVBAR =============== -->
+<!-- ================================= -->
+<header>
+    <nav>
+        <h2 class="logo">Portofolio</h2>
+        <ul>
+            <li><a href="#home" class="active">Beranda</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================================= -->
+<!-- ========== HERO ================= -->
+<!-- ================================= -->
+<section id="home" class="hero">
+    <div>
+        <h1>Halo, Saya <span>vina maulina</span></h1>
+        <p>Web Developer | Designer | Programmer</p>
+    </div>
+    <img src="foto/WhatsApp Image 2025-11-26 at 09.01.47_145a1975.jpg" class="profile-img" alt="Foto Profil Kamu">
+</section>
+
+<!-- ================================= -->
+<!-- ========== SKILL ================ -->
+<!-- ================================= -->
+<section id="skill" class="section">
+    <h2 style="text-align:center;">Skill</h2>
+
+    <div class="skill-list">
+        <div class="skill-item">HTML</div>
+        <div class="skill-item">CSS</div>
+        <div class="skill-item">UI/UX Design</div>
+    </div>
+</section>
+
+<!-- ================================= -->
+<!-- ========== PROJECT ============== -->
+<!-- ================================= -->
+<section id="project" class="section">
+    <h2 style="text-align:center;">Project</h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>membuat tabel sederhana</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>membuat tampilan login</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 3</h3>
+            <p>membuat website</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================================= -->
+<!-- ======= PENGALAMAN KERJA ========= -->
+<!-- ================================= -->
+<section id="pengalaman" class="section">
+    <h2 style="text-align:center;">
+1.Pembuat Website Sederhana
+
+2. membuat dan mengembangkan website sederhana menggunakan HTML dan CSS.
+
+3.Merancang layout halaman yang responsif untuk berbagai ukuran layar.
+
+4Mengimplementasikan desain agar tampil lebih rapi dan mudah digunakan.
+
+4.Melakukan perbaikan, update konten, dan memastikan website berjalan dengan baik.
+<section id="kontak" class="section contact">
+    <h2>Kontak</h2>
+    <p>Jika kamu ingin bekerja sama atau menghubungi saya, silakan kirim pesan melalui form di bawah ini.</p>
+
+    <section id="kontak" class="section contact">
+    <h2>Kontak</h2>
+    <p>Silakan hubungi saya melalui informasi berikut atau kirim pesan lewat form di bawah ini.</p>
+
+    <!-- Informasi Kontak Pribadi -->
+    <div class="contact-info">
+        <p><strong>Nama:</strong> Vina Maulina</p>
+        <p><strong>Email:</strong> vmaulina788@gmail.com</p>
+        <p><strong>No. HP / WhatsApp:</strong> 0831 3596 2559</p>
+        <p><strong>Alamat:</strong> Bandung, Jawa Barat</p>
+    </div>
+
+    <!-- Form Kontak -->
+    <form class="contact-form">
+        <input type="text" name="nama" placeholder="Nama Anda" required>
+        <input type="email" name="email" placeholder="Email Anda" required>
+        <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
